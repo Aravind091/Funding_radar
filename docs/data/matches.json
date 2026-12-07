@@ -1,6 +1,21 @@
 [
   {
     "source": "EU Funding & Tenders",
+    "id": "eu-43108390101201568lt",
+    "title": "Pažangūs kiekybiniai ledo ir sniego FRActure MEchanics modeliai, skirti GLObal atšilimo rizikos mažinimui",
+    "organism": "EU",
+    "date": "2025-11-01T00:00:00.000+0100",
+    "deadline": "",
+    "status": null,
+    "matched_via": "title",
+    "matched_keywords": [
+      "fracture mechanics"
+    ],
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/43108390101201568lt",
+    "found_at": "2026-12-07T20:41:25.637423+00:00"
+  },
+  {
+    "source": "EU Funding & Tenders",
     "id": "eu-43089234101326781mt",
     "title": "Gen2 - Green Liquid Hydrogen Production",
     "organism": "EU",
