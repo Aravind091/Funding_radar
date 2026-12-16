@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-12-16T02:53:46.034842+00:00",
+    "new_matches": 1,
+    "total_scanned": 16,
+    "errors": []
+  },
+  {
     "timestamp": "2026-12-15T03:27:09.354849+00:00",
     "new_matches": 0,
     "total_scanned": 15,
@@ -604,12 +610,6 @@
   },
   {
     "timestamp": "2026-09-06T11:37:17.697395+00:00",
-    "new_matches": 0,
-    "total_scanned": 5,
-    "errors": []
-  },
-  {
-    "timestamp": "2026-09-05T11:14:26.918047+00:00",
     "new_matches": 0,
     "total_scanned": 5,
     "errors": []
