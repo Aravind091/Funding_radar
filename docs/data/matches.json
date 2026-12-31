@@ -1,6 +1,21 @@
 [
   {
     "source": "BDNS (Spain)",
+    "id": "bdns-952951",
+    "title": "Resolucion de 30 de diciembre de i2026 por la que se convocan para el ejercicio 2026, las subvenciones en régimen de concurrencia competitiva, destinadas a ayudas para la adquisición de equipamiento científico-técnico de I+D+i, Agentes SAC",
+    "organism": "AUTONOMICA / ANDALUCÍA / CONSEJERÍA DE UNIVERSIDAD, INDUSTRIA, ENERGÍA E INNOVACIÓN",
+    "date": "2026-12-30",
+    "deadline": "2027-01-22",
+    "status": "Open until 2027-01-22",
+    "kind": "standing",
+    "matched_keywords": [
+      "equipamiento científico-técnico"
+    ],
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952951",
+    "found_at": "2026-12-31T15:12:26.545126+00:00"
+  },
+  {
+    "source": "BDNS (Spain)",
     "id": "bdns-949424",
     "title": "CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE  VALLADOLID Y LA ASOCIACIÓN CONEXIÓN DEPORTE VALLADOLID PARA EL IMPULSO DE PROYECTOS DE INNOVACIÓN Y EL FOMENTO DE LA COLABORACIÓN PÚBLICO-PRIVADA VINCULADOS AL ECOSISTEMA DEPORTIVO DE LA CIUDAD",
     "organism": "LOCAL / VALLADOLID / AYUNTAMIENTO DE VALLADOLID",
